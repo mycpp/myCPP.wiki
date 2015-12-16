@@ -26,6 +26,8 @@ Install R here: [for Windows](https://cran.r-project.org/bin/windows/base/) [for
 
 This is _the IDE_ for `R`. It simplifies the experience for you to code with `R` providing environments and output panes for you to develop with. For `Shiny`, RStudio is the primary (and by far easiest way) to run a `Shiny` app locally on your machine and to publish to shinyapps.io.
 
+[for All](https://www.rstudio.com/products/rstudio/download/)
+
 ## Set up Git in RStudio
 
 Excellent guide to [start](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN). Ignore Subversion.
