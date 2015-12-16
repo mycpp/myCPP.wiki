@@ -1,8 +1,9 @@
 # How to get Started
 
-* [Install R](#InstallR)
-* [Install Git](#InstallGit)
-* [Install RStudio](#InstallRStudio)
+* [Install R](#Install-R)
+* [Install Git](#Install-Git)
+* [Install RStudio](#Install-RStudio)
+* [Set up Git in RStudio](#Set-up-Git-in-RStudio)
 
 ## Install R
 
