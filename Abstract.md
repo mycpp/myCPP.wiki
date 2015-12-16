@@ -8,7 +8,7 @@ Justin Knowles<sup>1</sup>, Remy DeVoe<sup>2</sup>, Alex Pawlowski<sup>1</sup>, 
 
 ### Introduction
 
-The University of Tennessee’s Bredesen Center and Department of Nuclear Engineering have undergone a multi-year collaborative effort in evaluating the Environmental Protection Agency’s (EPA) Clean Power Plan (CPP) for its accuracy and fair treatment of all energy sources. One previous analysis conducted on the treatment of nuclear energy helped spark significant media coverage and a grassroots campaign throughout the American Nuclear Society responsible for over 500 comments submitted to the EPA [1]. Additionally, the Bredesen Center used this research to develop a publication summarizing inconsistencies related to other energy sources within the CPP [2]. The final submission of the CPP draft by the EPA addressed the vast majority of this publication’s outlined concerns. The final rule, with addressed comments, was submitted to the Federal Register on August 23, 2015 [3](#3) and has been a contentious topic of discussion with interested parties of the United States’ electric utility industry.
+The University of Tennessee’s Bredesen Center and Department of Nuclear Engineering have undergone a multi-year collaborative effort in evaluating the Environmental Protection Agency’s (EPA) Clean Power Plan (CPP) for its accuracy and fair treatment of all energy sources. One previous analysis conducted on the treatment of nuclear energy helped spark significant media coverage and a grassroots campaign throughout the American Nuclear Society responsible for over 500 comments submitted to the EPA [1](#1). Additionally, the Bredesen Center used this research to develop a publication summarizing inconsistencies related to other energy sources within the CPP [2](#2). The final submission of the CPP draft by the EPA addressed the vast majority of this publication’s outlined concerns. The final rule, with addressed comments, was submitted to the Federal Register on August 23, 2015 [3](#3) and has been a contentious topic of discussion with interested parties of the United States’ electric utility industry.
 
 To address this interest, the Bredesen Center is leading a collaborative effort in developing the Clean Power Plan State Compliance Evaluation Tool. This tool is focused on aiding policymakers and members of the interested public in understanding state compliance pathways. Although the EPA has provided one recommended pathway in the final CPP, user input variables are capable of displaying all possible pathways to the viewer. This tool is in the process of deployment with a preliminary version scheduled for online distribution. The purpose of this tool is to be a widely accessible, user-friendly, and an accurate representation of state compliance pathways.
 Tool Development
@@ -32,17 +32,17 @@ The authors would like to acknowledge the University of Tennessee Bredesen Cente
 
 ### References
 
-[[1.|1]] 
+1. <a id="1"></a>
 R. DeVoe, J. Knowles and S. Skutnik, "Unintended Anti-Nuclear Consequences Lurking in EPA Clean Power Plan," ANS Nuclear Cafe, 20 August 2014. [Online]. Available: www.ansnuclearcafe.org.
 
-[[2.|2]] 
+2. <a id="2"></a>
 J. Knowles, M. Christian, E. Clark, M. A. Cusentino, K. Myhre and G. Shaw, "Student Comment on: The Environmental Protection Agency's Clean Power Plan," University of Tennessee Baker Center, Knoxville, 2014.
 
-[[3.|3]] 
+3. <a id="3"></a>
 U.S. Environmental Protection Agency, "Carbon Pollution Emission Guidelines for Existing Stationary Sources: Electric Utility Generating Units," in 40 CFR Part 60, Washington, DC, National Archives and Records Administration, 2015, pp. 64661-65120.
 
-[4]
+4. <a id="4"></a>
 U.S. Energy Information Administration, "API Query Browser: EIA Data Sets," [Online]. Available: http://www.eia.gov/opendata/qb.cfm?category=371.
 
-[[5.|5]] 
+5. <a id="5"></a>
 Office of Air and Radiation, Office of Air Quality Planning Standards, "Regulatory Impact Anaysis for the Clean Power Plan Final Rule," U.S. Environmental Protection Agency, Washington, DC, 2015.
