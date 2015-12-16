@@ -32,17 +32,17 @@ The authors would like to acknowledge the University of Tennessee Bredesen Cente
 
 ### References
 
-1. <a id="1"></a>
+1. <a content id="1"></a>
 R. DeVoe, J. Knowles and S. Skutnik, "Unintended Anti-Nuclear Consequences Lurking in EPA Clean Power Plan," ANS Nuclear Cafe, 20 August 2014. [Online]. Available: www.ansnuclearcafe.org.
 
-2. <a id="2"></a>
+2. <a content id="2"></a>
 J. Knowles, M. Christian, E. Clark, M. A. Cusentino, K. Myhre and G. Shaw, "Student Comment on: The Environmental Protection Agency's Clean Power Plan," University of Tennessee Baker Center, Knoxville, 2014.
 
-3. <a id="3"></a>
+3. <a content id="3"></a>
 U.S. Environmental Protection Agency, "Carbon Pollution Emission Guidelines for Existing Stationary Sources: Electric Utility Generating Units," in 40 CFR Part 60, Washington, DC, National Archives and Records Administration, 2015, pp. 64661-65120.
 
-4. <a id="4"></a>
+4. <a content id="4"></a>
 U.S. Energy Information Administration, "API Query Browser: EIA Data Sets," [Online]. Available: http://www.eia.gov/opendata/qb.cfm?category=371.
 
-5. <a id="5"></a>
+5. <a content id="5"></a>
 Office of Air and Radiation, Office of Air Quality Planning Standards, "Regulatory Impact Anaysis for the Clean Power Plan Final Rule," U.S. Environmental Protection Agency, Washington, DC, 2015.
