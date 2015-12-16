@@ -1,8 +1,10 @@
-## CLEAN POWER PLAN STATE COMPLIANCE EVALUATION TOOL
+## Clean Power Plan State Compliance Evaluation Tool
 
 Justin Knowles<sup>1</sup>, Remy DeVoe<sup>2</sup>, Alex Pawlowski<sup>1</sup>, Jessica Velez<sup>1</sup>, Blake Palles<sup>1</sup>, Neil Herman<sup>1</sup>
-<sup>1^Bredesen Center for Interdisciplinary Research and Graduate Education, University of Tennessee
-<sup>2^Department of Nuclear Engineering, University of Tennessee
+
+<sup>1</sup>Bredesen Center for Interdisciplinary Research and Graduate Education, University of Tennessee
+
+<sup>2</sup>Department of Nuclear Engineering, University of Tennessee
 
 ### Introduction
 
