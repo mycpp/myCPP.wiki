@@ -13,13 +13,13 @@ Install R here: [for Windows](https://cran.r-project.org/bin/windows/base/) [for
 
 ## Install Git
 
-`Git` is a distributed version control system that just about every large software company uses: Google, Facebook, Microsoft, Twitter, LinkedIn, Netflix, etc., which manages distributed work flows. Each team member works on a bit of code, commits a change, and pushes to the codebase. From there, merges can take place that add the different code pieces together to form one unified change. From there, we can have multiple branches that allow the codebase to keep moving without affecting the most recent stable "release". It saves a lot of headaches from the usual challenges with multiple people working at the same time. Think of it as the Google Docs for shared coding. Only difference is that you are committing and pushing changes when you are ready, and pulling changes before you start (think of Google Docs as doing this for you automatically)
+`Git` is a distributed version control system that just about every large software company uses: Google, Facebook, Microsoft, Twitter, LinkedIn, Netflix, etc., which manages distributed work flows. Each team member works on a bit of code, `commit` a change, and `push` to the codebase. From there, `merge` can take place that add the different code pieces together to form one unified change. From there, we can select a `branch` that allows the codebase to keep moving without affecting the most recent stable `release`. It saves a lot of headaches from the usual challenges with multiple people working at the same time. Think of it as the Google Docs for shared coding. Only difference is that you are committing and pushing changes when you are ready, and pulling changes before you start (think of Google Docs as doing this for you automatically)
 
 [for Windows](https://git-scm.com/download/win) [For Mac/Linux](https://git-scm.com/downloads)
 
 ## Install RStudio
 
-This is _the IDE_ for `R`. It simplifies the experience for you to code with R providing environments and output panes for you to develop with. For `Shiny`, RStudio is the primary (and by far easiest way) to run a `Shiny` app locally on your machine and to publish to shinyapps.io.
+This is _the IDE_ for `R`. It simplifies the experience for you to code with `R` providing environments and output panes for you to develop with. For `Shiny`, RStudio is the primary (and by far easiest way) to run a `Shiny` app locally on your machine and to publish to shinyapps.io.
 
 ## Set up Git in RStudio
 
