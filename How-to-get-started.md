@@ -1,9 +1,14 @@
 # How to get Started
 
+* [Get a Github Account!](#user-content-git-github)
 * [Install R](#user-content-install-r)
 * [Install Git](#user-content-install-git)
 * [Install RStudio](#user-content-install-rstudio)
 * [Set up Git in RStudio](#user-content-set-up-git-in-rstudio)
+
+## Git Github
+
+Bam! This is github, an online repository service that provides access to all of the wonderful things that team code collaboration and open data can provide. Set up an account to get started! I'll add you to the team!
 
 ## Install R
 
