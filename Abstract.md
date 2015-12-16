@@ -41,7 +41,7 @@ J. Knowles, M. Christian, E. Clark, M. A. Cusentino, K. Myhre and G. Shaw, "Stud
 [[3.|3]] 
 U.S. Environmental Protection Agency, "Carbon Pollution Emission Guidelines for Existing Stationary Sources: Electric Utility Generating Units," in 40 CFR Part 60, Washington, DC, National Archives and Records Administration, 2015, pp. 64661-65120.
 
-[[4.|4]] 
+[4]
 U.S. Energy Information Administration, "API Query Browser: EIA Data Sets," [Online]. Available: http://www.eia.gov/opendata/qb.cfm?category=371.
 
 [[5.|5]] 
