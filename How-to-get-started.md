@@ -4,7 +4,6 @@
 * [Install R](#user-content-install-r)
 * [Install RStudio](#user-content-install-rstudio)
 * [Install Github] (#user-content-install-github)
-
 * Optional
    * [Install Git](#user-content-install-git)
    * [Set up Git in RStudio](#user-content-set-up-git-in-rstudio)
@@ -19,7 +18,6 @@ Bam! This is github, an online repository service that provides access to all of
 
 Install R here: [for Windows](https://cran.r-project.org/bin/windows/base/) [for Mac/Linux](https://cran.r-project.org/)
 
-
 ## Install RStudio
 
 This is _the IDE_ for `R`. It simplifies the experience for you to code with `R` providing environments and output panes for you to develop with. For `Shiny`, RStudio is the primary (and by far easiest way) to run a `Shiny` app locally on your machine and to publish to shinyapps.io.
@@ -29,6 +27,8 @@ This is _the IDE_ for `R`. It simplifies the experience for you to code with `R`
 ## Install Github
 
 For you to be able to push updates to Github, using Github for Desktop to manage uploading files to Github, rather than using Git through RStudio. This tool provides a great way to interact with markdown documents and other files on the Github Repository.
+
+[For Mac and Windows](https://desktop.github.com/)
 
 ## Optional
 
