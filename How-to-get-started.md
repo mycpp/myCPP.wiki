@@ -10,7 +10,7 @@
 
 ## Git Github
 
-Bam! This is github, an online repository service that provides access to all of the wonderful things that team code collaboration and open data can provide. Set up an account to get started! I'll add you to the team!
+Bam! This is github, an online repository service that provides access to all of the wonderful things that team code collaboration and open data can provide. [Set up an account](https://github.com/join) to get started! Email [me](mailto:apawlows@vols.utk.edu) and I'll add you to the team!
 
 ## Install R
 
