@@ -3,7 +3,6 @@
 We'll walk you through the steps to using our tool.
 
 To begin:
-##Screenshots to be updated as the tool is updated! ##
 
 ##State Selection##
 
