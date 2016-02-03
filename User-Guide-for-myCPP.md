@@ -4,6 +4,9 @@ We'll walk you through the steps to using our tool.
 
 This guide includes:
 * [State Selection](#state-selection)
+* [Map](#map)
+* [CO<sub>2</sub> Emissions Graph](#CO2-Emissions-Graph)
+* [Sliders](#Sliders:)
 
 
 ##State Selection##
