@@ -16,7 +16,7 @@ The user selects which state to work with.
 
 ![](https://raw.githubusercontent.com/bccpp/myCPP/master/documentation/screenshots/media%20for%20wiki/image1.png)
 
-[return to the top](#welcome-to-the-tool-user-guide)
+[(return to the top)](#welcome-to-the-tool-user-guide)
 ##Map##
 
 All electricity generating units (EGUs) are shown and color-coded based on their technology.
