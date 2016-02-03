@@ -6,7 +6,8 @@ This guide includes:
 * [State Selection](#state-selection)
 * [Map](#map)
 * [CO<sub>2</sub> Emissions Graph](#CO2-Emissions-Graph)
-* [Sliders](#Sliders:)
+* [Sliders](#Sliders)
+* [Walk Through](#Walk-Through)
 
 
 ##State Selection##
