@@ -2,7 +2,9 @@
 
 We'll walk you through the steps to using our tool.
 
-To begin:
+This guide includes:
+* [State Selection](#state-selection)
+
 
 ##State Selection##
 
