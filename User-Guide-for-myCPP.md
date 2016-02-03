@@ -121,4 +121,5 @@ With adjustments:
 ![](https://raw.githubusercontent.com/bccpp/myCPP/master/documentation/screenshots/media%20for%20wiki/image16.png)
 
 Note the combination of energy generation source changes that get your state closest to 100% achieved in both goals.
+
 [return to the top](#welcome-to-the-tool-user-guide)
