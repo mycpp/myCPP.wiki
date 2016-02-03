@@ -38,6 +38,7 @@ Generation (MWh) Map
 Carbon Emissions (tons of CO<sub>2</sub>) map:
 
 ![](https://raw.githubusercontent.com/bccpp/myCPP/master/documentation/screenshots/media%20for%20wiki/image6.png)
+
 [return to the top](#welcome-to-the-tool-user-guide)
 ##CO<sub>2</sub> Emissions Graph##
 
@@ -52,6 +53,7 @@ The rate-based CPP compliance calculations are based off of lbs CO<sub>2</sub>/M
 The mass-based CPP compliance calculations are based on tons of CO<sub>2</sub> emitted:
 
 ![](https://raw.githubusercontent.com/bccpp/myCPP/master/documentation/screenshots/media%20for%20wiki/image8.png)
+
 [return to the top](#welcome-to-the-tool-user-guide)
 ##Sliders:##
 
@@ -74,6 +76,7 @@ Capacity Additions allow the user to determine which energy sources may be added
 Capacity Reductions allow the user to determine which energy sources may be decreased or removed to boost the state’s CPP compliance and energy generation.
 
 ![](https://raw.githubusercontent.com/bccpp/myCPP/master/documentation/screenshots/media%20for%20wiki/image12.png)
+
 [return to the top](#welcome-to-the-tool-user-guide)
 ##Walk-Through##
 
