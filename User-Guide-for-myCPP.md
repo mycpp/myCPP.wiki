@@ -7,7 +7,7 @@ This guide includes:
 * [Map](#map)
 * [CO<sub>2</sub> Emissions Graph](#co2-emissions-graph)
 * [Sliders](#sliders)
-* [WalkThrough](#walkthrough)
+* [Walkthrough](#walkthrough)
 
 Looking for how the EPA determined each state's goals? Click [here](https://github.com/bccpp/myCPP/wiki/How-does-EPA-arrive-at-the-CPP%E2%80%99s-2030-State-Goals%3F) for an explanation and example.
 
@@ -79,7 +79,7 @@ Capacity Reductions allow the user to determine which energy sources may be decr
 ![](https://raw.githubusercontent.com/bccpp/myCPP/master/documentation/screenshots/media%20for%20wiki/image12.png)
 
 [(return to the top)](#welcome-to-the-tool-user-guide)
-##WalkThrough##
+##Walkthrough##
 
 Select your state.
 
