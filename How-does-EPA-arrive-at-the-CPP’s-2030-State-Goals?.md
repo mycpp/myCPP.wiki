@@ -1,11 +1,3 @@
-CPP draft wiki: How does EPA arrive at the CPP’s 2030 State Goals?
-
-Primary resources:
-
-> tsd-cpp-emission-performance-rate-goal-computation.pdf and tsd-cpp-ghg-mitigation-measures.pdf found at:
->
-> http://www.epa.gov/cleanpowerplan/clean-power-plan-final-rule-technical-documents
-
 EPA determined State emissions rate and mass goals for 2030 according to the following approach. See the listed resources for additional information.
 
 1.  Determine *baseline* CO2 emissions and electricity generation:
@@ -57,3 +49,9 @@ Using the tool functionality you can visualize several options for reaching the 
 Results of myCPP are APPROXIMATE based on EPA methodology and a variety of data sources. Expected EGU retirements and new construction should also be considered for determining each State Plan; data on these are not included in the tool. When considering planned construction remember that “nameplate capacity” is an absolute maximum annual generation under 100% operating hours at 100% operating efficiency – typical actual net generation is rarely more than 75% of this value and often below 50%, depending on the category of electricity generation technology. Each State is expected to work with EPA project coordinators to verify and finalize State Plan components by June 30, 2016 or if an extension had been applied for and granted, by June 30, 2017.
 
 See the myCPP [User Guide](https://github.com/bccpp/myCPP/wiki/User-Guide-for-myCPP)
+
+Primary resources:
+
+> tsd-cpp-emission-performance-rate-goal-computation.pdf and tsd-cpp-ghg-mitigation-measures.pdf found at:
+>
+> http://www.epa.gov/cleanpowerplan/clean-power-plan-final-rule-technical-documents
