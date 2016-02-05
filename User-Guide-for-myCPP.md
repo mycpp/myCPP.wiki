@@ -7,9 +7,9 @@ This guide includes:
 * [Map](#map)
 * [CO<sub>2</sub> Emissions Graph](#co2-emissions-graph)
 * [Sliders](#sliders)
-* [Walk-Through](#walk-through)
+* [WalkThrough](#walkthrough)
 
-Looking for how the EPA determined each state's goals? Click [here](https://github.com/bccpp/myCPP/wiki/How-does-EPA-arrive-at-the-CPP%E2%80%99s-2030-State-Goals%3F) for a walkthrough.
+Looking for how the EPA determined each state's goals? Click [here](https://github.com/bccpp/myCPP/wiki/How-does-EPA-arrive-at-the-CPP%E2%80%99s-2030-State-Goals%3F) for an explanation and example.
 
 ##State Selection##
 
