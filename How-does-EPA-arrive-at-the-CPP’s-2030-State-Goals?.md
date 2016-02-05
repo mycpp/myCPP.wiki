@@ -24,7 +24,7 @@ EPA determined State emissions rate and mass goals for 2030 according to the fol
 
 8.  *State may use any combination of on-site or off-site approaches for meeting the interim and final State Goal* (**i.e. the State is NOT required to achieve the assumptions used for calculating the goal, they ARE required to present a plan demonstrating how other pathways will be used to reach the same goal.**)
 
-Notes:
+## Notes
 
 -   The EPA approach relies primarily on expanding the electricity production and reducing emissions from *existing* “likely affected units.” Various affected EGUs are scheduled for retirement prior to the compliance timeline, and some completed projects will reach the commercial market during the interim compliance period.
 
@@ -36,9 +36,9 @@ Notes:
 
 -   The State goal calculations do not account for changes in consumer demand resulting from energy efficiencies, private generation, or the number of consumers – each may influence the development of a State Plan.
 
-**Example calculations for Alabama**
+## Example calculations for Alabama
 
-(Using baseline data from EPA’s “tsd-cpp-emission-performance-rate-goal-computation-appendix-1-5.xls”)
+> Using baseline data from EPA’s “tsd-cpp-emission-performance-rate-goal-computation-appendix-1-5.xls"
 
 Alabama has 39 Coal and O/S steam EGUs included - generating 46,059,840 MWh in 2012, resulting in a Calculated emissions rate of 2,263 lb CO2/MWh (this represents 46% of the share of likely affected EGU electricity production). Additionally, there are 55 NGCC EGUs generating 53,492,096 MWh yielding an annual capacity factor of 65% of the achieved summertime capacity or 59% of annual nameplate capacity (10333 MW). NGCC in AL has a calculated emissions rate of 877 lb CO2/MWh. This yields a combined baseline emissions rate of 1518 lb CO2/MWh for the state (shown as a red line in the bar graph). There are 221 total excluded EGUs – encompassing substantial hydropower, nuclear, and geothermal electricity. Significant biomass combustion also occurs within the non-commercial sector, and thus is not considered in the CPP. Most wind power is purchased as RE credits from out-of-state units.
 
@@ -50,7 +50,7 @@ Results of myCPP are APPROXIMATE based on EPA methodology and a variety of data 
 
 See the myCPP [User Guide](https://github.com/bccpp/myCPP/wiki/User-Guide-for-myCPP)
 
-Primary resources:
+## Primary resources:
 
 > tsd-cpp-emission-performance-rate-goal-computation.pdf and tsd-cpp-ghg-mitigation-measures.pdf found at:
 >
