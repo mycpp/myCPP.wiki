@@ -9,6 +9,7 @@ This guide includes:
 * [Sliders](#sliders)
 * [Walk-Through](#walk-through)
 
+Looking for how the EPA determined each state's goals? Click [here](https://github.com/bccpp/myCPP/wiki/How-does-EPA-arrive-at-the-CPP%E2%80%99s-2030-State-Goals%3F) for a walkthrough.
 
 ##State Selection##
 
