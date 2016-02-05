@@ -79,7 +79,7 @@ Capacity Reductions allow the user to determine which energy sources may be decr
 ![](https://raw.githubusercontent.com/bccpp/myCPP/master/documentation/screenshots/media%20for%20wiki/image12.png)
 
 [(return to the top)](#welcome-to-the-tool-user-guide)
-##Walk-Through##
+##WalkThrough##
 
 Select your state.
 
